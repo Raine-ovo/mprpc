@@ -1,0 +1,12 @@
+11:11:27 => [ERROR] first log message!
+11:11:27 => [INFO] /home/rainytail/project/mprpc/example/callee/friendservice.cc:main:50
+11:11:27 => [INFO] <NotifyService> service_name: FriendServiceRpc
+15:38:14 => [INFO]first log message!
+15:38:14 => [ERROR]/home/rainytail/project/mprpc/example/callee/friendservice.cc:main:50
+15:38:14 => [INFO]<NotifyService> service_name: FriendServiceRpc
+15:39:35 => [INFO]first log message!
+15:39:35 => [ERROR]/home/rainytail/project/mprpc/example/callee/friendservice.cc:main:50
+15:39:35 => [INFO]<NotifyService> service_name: FriendServiceRpc
+15:50:13 => [INFO]first log message!
+15:50:13 => [ERROR]/home/rainytail/project/mprpc/example/callee/friendservice.cc:main:50
+15:50:13 => [INFO]<NotifyService> service_name: FriendServiceRpc
